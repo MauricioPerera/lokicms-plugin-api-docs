@@ -1,0 +1,41 @@
+{
+  "name": "lokicms-plugin-api-docs",
+  "version": "1.0.0",
+  "description": "API documentation generator for LokiCMS with OpenAPI, Markdown, and TypeScript output",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "lokicms",
+    "plugin",
+    "api",
+    "documentation",
+    "openapi",
+    "swagger",
+    "typescript",
+    "mcp"
+  ],
+  "author": "LokiCMS",
+  "license": "MIT",
+  "peerDependencies": {
+    "zod": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0",
+    "zod": "^3.22.0"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MauricioPerera/lokicms-plugin-api-docs.git"
+  }
+}
